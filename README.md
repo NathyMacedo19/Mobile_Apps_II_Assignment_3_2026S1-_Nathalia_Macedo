@@ -37,6 +37,16 @@ A selector at the top of the screen switches the whole app between Room (stored 
 | Read real-time values from a sensor | **Sensor** tab shows the light sensor value in lux, updated live. If the device has no light sensor, the app uses the accelerometer |
 | Button that captures the value into a collection and shows the average | "Capture value" adds the current reading to a list; the average of all captured values is shown below it. "Clear" empties the list |
 
+## Screenshots
+
+| Customers | Add Customer (validation error) | Total Balance | Sensor |
+| --- | --- | --- | --- |
+| <img src="Screenshots/customers.png" width="200"> | <img src="Screenshots/addcustomerswith%20erro.png" width="200"> | <img src="Screenshots/totalbalance.png" width="200"> | <img src="Screenshots/sensor.png" width="200"> |
+
+Customers saved in Firebase Realtime Database:
+
+<img src="Screenshots/firebaseconsole.png" width="700">
+
 ## Tech stack
 
 - Kotlin, Jetpack Compose, Material 3
@@ -97,6 +107,10 @@ All 15 unit tests pass (including the default `ExampleUnitTest`). The exported r
 | `CustomerCalculatorTest` | Total is 850.00 for the four starting customers, 0 for an empty list, and updates when a customer is added |
 | `AverageCalculatorTest` | Average of several values, of one value, and of an empty list |
 | `RoomDatabaseTest` | `CustomerEntity` converts to and from `Customer` correctly |
+
+## Presentation
+
+The slides for the 5-minute presentation are in `Customers Database Presentation.pptx`. Speaker notes are included on each slide.
 
 ## Use of AI
 
