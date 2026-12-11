@@ -101,6 +101,8 @@ Right-click the `app/src/test` folder and choose **Run 'Tests in ...'**, or run:
 
 All 15 unit tests pass (including the default `ExampleUnitTest`). The exported report is in `Test Results - CustomersDatabaseJUnit.html` at the root of the repository.
 
+<img src="Screenshots/tests.png" width="700">
+
 | Test class | What it checks |
 | --- | --- |
 | `CustomerValidatorTest` | Positive numbers pass; zero, negative values, text, `NaN` and `Infinity` fail with the right message |
